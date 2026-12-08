@@ -1,0 +1,361 @@
+timestamp,service,level,status_code,response_ms,message
+2026-11-01 00:00:00+00:00,auth,ERROR,503,800,Rejected token=fake-demo-key for demo@example.test
+2026-11-01 00:00:30+00:00,payments,INFO,200,51,Request completed
+2026-11-01 00:01:00+00:00,search,INFO,200,52,Request completed
+2026-11-01 00:01:30+00:00,auth,INFO,200,53,Request completed
+2026-11-01 00:02:00+00:00,payments,INFO,200,54,Request completed
+2026-11-01 00:02:30+00:00,search,INFO,200,55,Request completed
+2026-11-01 00:03:00+00:00,auth,INFO,200,56,Request completed
+2026-11-01 00:03:30+00:00,payments,INFO,200,57,Request completed
+2026-11-01 00:04:00+00:00,search,INFO,200,58,Request completed
+2026-11-01 00:04:30+00:00,auth,INFO,200,59,Request completed
+2026-11-01 00:05:00+00:00,payments,INFO,200,60,Request completed
+2026-11-01 00:05:30+00:00,search,INFO,200,61,Request completed
+2026-11-01 00:06:00+00:00,auth,INFO,200,62,Request completed
+2026-11-01 00:06:30+00:00,payments,INFO,200,63,Request completed
+2026-11-01 00:07:00+00:00,search,INFO,200,64,Request completed
+2026-11-01 00:07:30+00:00,auth,INFO,200,65,Request completed
+2026-11-01 00:08:00+00:00,payments,INFO,200,66,Request completed
+2026-11-01 00:08:30+00:00,search,INFO,200,67,Request completed
+2026-11-01 00:09:00+00:00,auth,INFO,200,68,Request completed
+2026-11-01 00:09:30+00:00,payments,WARN,429,69,Rate limit approaching
+2026-11-01 00:10:00+00:00,search,INFO,200,70,Request completed
+2026-11-01 00:10:30+00:00,auth,INFO,200,71,Request completed
+2026-11-01 00:11:00+00:00,payments,INFO,200,72,Request completed
+2026-11-01 00:11:30+00:00,search,INFO,200,73,Request completed
+2026-11-01 00:12:00+00:00,auth,INFO,200,74,Request completed
+2026-11-01 00:12:30+00:00,payments,INFO,200,75,Request completed
+2026-11-01 00:13:00+00:00,search,INFO,200,76,Request completed
+2026-11-01 00:13:30+00:00,auth,INFO,200,77,Request completed
+2026-11-01 00:14:00+00:00,payments,INFO,200,78,Request completed
+2026-11-01 00:14:30+00:00,search,INFO,200,79,Request completed
+2026-11-01 00:15:00+00:00,auth,INFO,200,80,Request completed
+2026-11-01 00:15:30+00:00,payments,INFO,200,81,Request completed
+2026-11-01 00:16:00+00:00,search,INFO,200,82,Request completed
+2026-11-01 00:16:30+00:00,auth,INFO,200,83,Request completed
+2026-11-01 00:17:00+00:00,payments,INFO,200,84,Request completed
+2026-11-01 00:17:30+00:00,search,INFO,200,85,Request completed
+2026-11-01 00:18:00+00:00,auth,INFO,200,86,Request completed
+2026-11-01 00:18:30+00:00,payments,INFO,200,50,Request completed
+2026-11-01 00:19:00+00:00,search,WARN,429,51,Rate limit approaching
+2026-11-01 00:19:30+00:00,auth,INFO,200,52,Request completed
+2026-11-01 00:20:00+00:00,payments,INFO,200,53,Request completed
+2026-11-01 00:20:30+00:00,search,INFO,200,54,Request completed
+2026-11-01 00:21:00+00:00,auth,INFO,200,55,Request completed
+2026-11-01 00:21:30+00:00,payments,ERROR,503,806,Upstream timeout request 43 from 192.0.2.4
+2026-11-01 00:22:00+00:00,search,INFO,200,57,Request completed
+2026-11-01 00:22:30+00:00,auth,INFO,200,58,Request completed
+2026-11-01 00:23:00+00:00,payments,INFO,200,59,Request completed
+2026-11-01 00:23:30+00:00,search,INFO,200,60,Request completed
+2026-11-01 00:24:00+00:00,auth,INFO,200,61,Request completed
+2026-11-01 00:24:30+00:00,payments,INFO,200,62,Request completed
+2026-11-01 00:25:00+00:00,search,INFO,200,63,Request completed
+2026-11-01 00:25:30+00:00,auth,INFO,200,64,Request completed
+2026-11-01 00:26:00+00:00,payments,INFO,200,65,Request completed
+2026-11-01 00:26:30+00:00,search,INFO,200,66,Request completed
+2026-11-01 00:27:00+00:00,auth,INFO,200,67,Request completed
+2026-11-01 00:27:30+00:00,payments,INFO,200,68,Request completed
+2026-11-01 00:28:00+00:00,search,INFO,200,69,Request completed
+2026-11-01 00:28:30+00:00,auth,WARN,429,70,Rate limit approaching
+2026-11-01 00:29:00+00:00,payments,INFO,200,71,Request completed
+2026-11-01 00:29:30+00:00,search,INFO,200,72,Request completed
+2026-11-01 00:30:00+00:00,auth,INFO,200,73,Request completed
+2026-11-01 00:30:30+00:00,payments,INFO,200,74,Request completed
+2026-11-01 00:31:00+00:00,search,INFO,200,75,Request completed
+2026-11-01 00:31:30+00:00,auth,INFO,200,76,Request completed
+2026-11-01 00:32:00+00:00,payments,INFO,200,77,Request completed
+2026-11-01 00:32:30+00:00,search,INFO,200,78,Request completed
+2026-11-01 00:33:00+00:00,auth,INFO,200,79,Request completed
+2026-11-01 00:33:30+00:00,payments,INFO,200,80,Request completed
+2026-11-01 00:34:00+00:00,search,INFO,200,81,Request completed
+2026-11-01 00:34:30+00:00,auth,INFO,200,82,Request completed
+2026-11-01 00:35:00+00:00,payments,INFO,200,83,Request completed
+2026-11-01 00:35:30+00:00,search,INFO,200,84,Request completed
+2026-11-01 00:36:00+00:00,auth,INFO,200,85,Request completed
+2026-11-01 00:36:30+00:00,payments,INFO,200,86,Request completed
+2026-11-01 00:37:00+00:00,search,INFO,200,50,Request completed
+2026-11-01 00:37:30+00:00,auth,INFO,200,51,Request completed
+2026-11-01 00:38:00+00:00,payments,WARN,429,52,Rate limit approaching
+2026-11-01 00:38:30+00:00,search,INFO,200,53,Request completed
+2026-11-01 00:39:00+00:00,auth,INFO,200,54,Request completed
+2026-11-01 00:39:30+00:00,payments,INFO,200,55,Request completed
+2026-11-01 00:40:00+00:00,search,INFO,200,56,Request completed
+2026-11-01 00:40:30+00:00,auth,INFO,200,57,Request completed
+2026-11-01 00:41:00+00:00,payments,INFO,200,58,Request completed
+2026-11-01 00:41:30+00:00,search,INFO,200,59,Request completed
+2026-11-01 00:42:00+00:00,auth,INFO,200,60,Request completed
+2026-11-01 00:42:30+00:00,payments,INFO,200,61,Request completed
+2026-11-01 00:43:00+00:00,search,ERROR,503,812,Upstream timeout request 86 from 192.0.2.4
+2026-11-01 00:43:30+00:00,auth,INFO,200,63,Request completed
+2026-11-01 00:44:00+00:00,payments,INFO,200,64,Request completed
+2026-11-01 00:44:30+00:00,search,INFO,200,65,Request completed
+2026-11-01 00:45:00+00:00,auth,INFO,200,66,Request completed
+2026-11-01 00:45:30+00:00,payments,ERROR,503,817,Upstream timeout request 91 from 192.0.2.4
+2026-11-01 00:46:00+00:00,search,INFO,200,68,Request completed
+2026-11-01 00:46:30+00:00,auth,INFO,200,69,Request completed
+2026-11-01 00:47:00+00:00,payments,ERROR,503,820,Upstream timeout request 94 from 192.0.2.4
+2026-11-01 00:47:30+00:00,search,WARN,429,71,Rate limit approaching
+2026-11-01 00:48:00+00:00,auth,INFO,200,72,Request completed
+2026-11-01 00:48:30+00:00,payments,ERROR,503,823,Upstream timeout request 97 from 192.0.2.4
+2026-11-01 00:49:00+00:00,search,INFO,200,74,Request completed
+2026-11-01 00:49:30+00:00,auth,INFO,200,75,Request completed
+2026-11-01 00:50:00+00:00,payments,ERROR,503,826,Upstream timeout request 100 from 192.0.2.4
+2026-11-01 00:50:30+00:00,search,INFO,200,77,Request completed
+2026-11-01 00:51:00+00:00,auth,INFO,200,78,Request completed
+2026-11-01 00:51:30+00:00,payments,ERROR,503,829,Upstream timeout request 103 from 192.0.2.4
+2026-11-01 00:52:00+00:00,search,INFO,200,80,Request completed
+2026-11-01 00:52:30+00:00,auth,INFO,200,81,Request completed
+2026-11-01 00:53:00+00:00,payments,ERROR,503,832,Upstream timeout request 106 from 192.0.2.4
+2026-11-01 00:53:30+00:00,search,INFO,200,83,Request completed
+2026-11-01 00:54:00+00:00,auth,INFO,200,84,Request completed
+2026-11-01 00:54:30+00:00,payments,ERROR,503,835,Upstream timeout request 109 from 192.0.2.4
+2026-11-01 00:55:00+00:00,search,INFO,200,86,Request completed
+2026-11-01 00:55:30+00:00,auth,INFO,200,50,Request completed
+2026-11-01 00:56:00+00:00,payments,ERROR,503,801,Upstream timeout request 112 from 192.0.2.4
+2026-11-01 00:56:30+00:00,search,INFO,200,52,Request completed
+2026-11-01 00:57:00+00:00,auth,WARN,429,53,Rate limit approaching
+2026-11-01 00:57:30+00:00,payments,ERROR,503,804,Upstream timeout request 115 from 192.0.2.4
+2026-11-01 00:58:00+00:00,search,INFO,200,55,Request completed
+2026-11-01 00:58:30+00:00,auth,INFO,200,56,Request completed
+2026-11-01 00:59:00+00:00,payments,ERROR,503,807,Upstream timeout request 118 from 192.0.2.4
+2026-11-01 00:59:30+00:00,search,INFO,200,58,Request completed
+2026-11-01 01:00:00+00:00,auth,INFO,200,59,Request completed
+2026-11-01 01:00:30+00:00,payments,INFO,200,60,Request completed
+2026-11-01 01:01:00+00:00,search,INFO,200,61,Request completed
+2026-11-01 01:01:30+00:00,auth,INFO,200,62,Request completed
+2026-11-01 01:02:00+00:00,payments,INFO,200,63,Request completed
+2026-11-01 01:02:30+00:00,search,INFO,200,64,Request completed
+2026-11-01 01:03:00+00:00,auth,INFO,200,65,Request completed
+2026-11-01 01:03:30+00:00,payments,INFO,200,66,Request completed
+2026-11-01 01:04:00+00:00,search,INFO,200,67,Request completed
+2026-11-01 01:04:30+00:00,auth,ERROR,503,818,Upstream timeout request 129 from 192.0.2.4
+2026-11-01 01:05:00+00:00,payments,INFO,200,69,Request completed
+2026-11-01 01:05:30+00:00,search,INFO,200,70,Request completed
+2026-11-01 01:06:00+00:00,auth,INFO,200,71,Request completed
+2026-11-01 01:06:30+00:00,payments,WARN,429,72,Rate limit approaching
+2026-11-01 01:07:00+00:00,search,INFO,200,73,Request completed
+2026-11-01 01:07:30+00:00,auth,INFO,200,74,Request completed
+2026-11-01 01:08:00+00:00,payments,INFO,200,75,Request completed
+2026-11-01 01:08:30+00:00,search,INFO,200,76,Request completed
+2026-11-01 01:09:00+00:00,auth,INFO,200,77,Request completed
+2026-11-01 01:09:30+00:00,payments,INFO,200,78,Request completed
+2026-11-01 01:10:00+00:00,search,INFO,200,79,Request completed
+2026-11-01 01:10:30+00:00,auth,INFO,200,80,Request completed
+2026-11-01 01:11:00+00:00,payments,INFO,200,81,Request completed
+2026-11-01 01:11:30+00:00,search,INFO,200,82,Request completed
+2026-11-01 01:12:00+00:00,auth,INFO,200,83,Request completed
+2026-11-01 01:12:30+00:00,payments,INFO,200,84,Request completed
+2026-11-01 01:13:00+00:00,search,INFO,200,85,Request completed
+2026-11-01 01:13:30+00:00,auth,INFO,200,86,Request completed
+2026-11-01 01:14:00+00:00,payments,INFO,200,50,Request completed
+2026-11-01 01:14:30+00:00,search,INFO,200,51,Request completed
+2026-11-01 01:15:00+00:00,auth,INFO,200,52,Request completed
+2026-11-01 01:15:30+00:00,payments,INFO,200,53,Request completed
+2026-11-01 01:16:00+00:00,search,WARN,429,54,Rate limit approaching
+2026-11-01 01:16:30+00:00,auth,INFO,200,55,Request completed
+2026-11-01 01:17:00+00:00,payments,INFO,200,56,Request completed
+2026-11-01 01:17:30+00:00,search,INFO,200,57,Request completed
+2026-11-01 01:18:00+00:00,auth,INFO,200,58,Request completed
+2026-11-01 01:18:30+00:00,payments,INFO,200,59,Request completed
+2026-11-01 01:19:00+00:00,search,INFO,200,60,Request completed
+2026-11-01 01:19:30+00:00,auth,INFO,200,61,Request completed
+2026-11-01 01:20:00+00:00,payments,INFO,200,62,Request completed
+2026-11-01 01:20:30+00:00,search,INFO,200,63,Request completed
+2026-11-01 01:21:00+00:00,auth,INFO,200,64,Request completed
+2026-11-01 01:21:30+00:00,payments,INFO,200,65,Request completed
+2026-11-01 01:22:00+00:00,search,INFO,200,66,Request completed
+2026-11-01 01:22:30+00:00,auth,INFO,200,67,Request completed
+2026-11-01 01:23:00+00:00,payments,INFO,200,68,Request completed
+2026-11-01 01:23:30+00:00,search,INFO,200,69,Request completed
+2026-11-01 01:24:00+00:00,auth,INFO,200,70,Request completed
+2026-11-01 01:24:30+00:00,payments,INFO,200,71,Request completed
+2026-11-01 01:25:00+00:00,search,INFO,200,72,Request completed
+2026-11-01 01:25:30+00:00,auth,WARN,429,73,Rate limit approaching
+2026-11-01 01:26:00+00:00,payments,ERROR,503,824,Upstream timeout request 172 from 192.0.2.4
+2026-11-01 01:26:30+00:00,search,INFO,200,75,Request completed
+2026-11-01 01:27:00+00:00,auth,INFO,200,76,Request completed
+2026-11-01 01:27:30+00:00,payments,INFO,200,77,Request completed
+2026-11-01 01:28:00+00:00,search,INFO,200,78,Request completed
+2026-11-01 01:28:30+00:00,auth,INFO,200,79,Request completed
+2026-11-01 01:29:00+00:00,payments,INFO,200,80,Request completed
+2026-11-01 01:29:30+00:00,search,INFO,200,81,Request completed
+2026-11-01 01:30:00+00:00,auth,INFO,200,82,Request completed
+2026-11-01 01:30:30+00:00,payments,INFO,200,83,Request completed
+2026-11-01 01:31:00+00:00,search,INFO,200,84,Request completed
+2026-11-01 01:31:30+00:00,auth,INFO,200,85,Request completed
+2026-11-01 01:32:00+00:00,payments,INFO,200,86,Request completed
+2026-11-01 01:32:30+00:00,search,INFO,200,50,Request completed
+2026-11-01 01:33:00+00:00,auth,INFO,200,51,Request completed
+2026-11-01 01:33:30+00:00,payments,INFO,200,52,Request completed
+2026-11-01 01:34:00+00:00,search,INFO,200,53,Request completed
+2026-11-01 01:34:30+00:00,auth,INFO,200,54,Request completed
+2026-11-01 01:35:00+00:00,payments,WARN,429,55,Rate limit approaching
+2026-11-01 01:35:30+00:00,search,INFO,200,56,Request completed
+2026-11-01 01:36:00+00:00,auth,INFO,200,57,Request completed
+2026-11-01 01:36:30+00:00,payments,INFO,200,58,Request completed
+2026-11-01 01:37:00+00:00,search,INFO,200,59,Request completed
+2026-11-01 01:37:30+00:00,auth,INFO,200,60,Request completed
+2026-11-01 01:38:00+00:00,payments,INFO,200,61,Request completed
+2026-11-01 01:38:30+00:00,search,INFO,200,62,Request completed
+2026-11-01 01:39:00+00:00,auth,INFO,200,63,Request completed
+2026-11-01 01:39:30+00:00,payments,INFO,200,64,Request completed
+2026-11-01 01:40:00+00:00,search,INFO,200,65,Request completed
+2026-11-01 01:40:30+00:00,auth,INFO,200,66,Request completed
+2026-11-01 01:41:00+00:00,payments,INFO,200,67,Request completed
+2026-11-01 01:41:30+00:00,search,INFO,200,68,Request completed
+2026-11-01 01:42:00+00:00,auth,INFO,200,69,Request completed
+2026-11-01 01:42:30+00:00,payments,INFO,200,70,Request completed
+2026-11-01 01:43:00+00:00,search,INFO,200,71,Request completed
+2026-11-01 01:43:30+00:00,auth,INFO,200,72,Request completed
+2026-11-01 01:44:00+00:00,payments,INFO,200,73,Request completed
+2026-11-01 01:44:30+00:00,search,WARN,429,74,Rate limit approaching
+2026-11-01 01:45:00+00:00,auth,INFO,200,75,Request completed
+2026-11-01 01:45:30+00:00,payments,INFO,200,76,Request completed
+2026-11-01 01:46:00+00:00,search,INFO,200,77,Request completed
+2026-11-01 01:46:30+00:00,auth,INFO,200,78,Request completed
+2026-11-01 01:47:00+00:00,payments,INFO,200,79,Request completed
+2026-11-01 01:47:30+00:00,search,ERROR,503,830,Upstream timeout request 215 from 192.0.2.4
+2026-11-01 01:48:00+00:00,auth,INFO,200,81,Request completed
+2026-11-01 01:48:30+00:00,payments,INFO,200,82,Request completed
+2026-11-01 01:49:00+00:00,search,INFO,200,83,Request completed
+2026-11-01 01:49:30+00:00,auth,INFO,200,84,Request completed
+2026-11-01 01:50:00+00:00,payments,INFO,200,85,Request completed
+2026-11-01 01:50:30+00:00,search,INFO,200,86,Request completed
+2026-11-01 01:51:00+00:00,auth,INFO,200,50,Request completed
+2026-11-01 01:51:30+00:00,payments,INFO,200,51,Request completed
+2026-11-01 01:52:00+00:00,search,INFO,200,52,Request completed
+2026-11-01 01:52:30+00:00,auth,INFO,200,53,Request completed
+2026-11-01 01:53:00+00:00,payments,INFO,200,54,Request completed
+2026-11-01 01:53:30+00:00,search,INFO,200,55,Request completed
+2026-11-01 01:54:00+00:00,auth,WARN,429,56,Rate limit approaching
+2026-11-01 01:54:30+00:00,payments,INFO,200,57,Request completed
+2026-11-01 01:55:00+00:00,search,INFO,200,58,Request completed
+2026-11-01 01:55:30+00:00,auth,INFO,200,59,Request completed
+2026-11-01 01:56:00+00:00,payments,INFO,200,60,Request completed
+2026-11-01 01:56:30+00:00,search,INFO,200,61,Request completed
+2026-11-01 01:57:00+00:00,auth,INFO,200,62,Request completed
+2026-11-01 01:57:30+00:00,payments,INFO,200,63,Request completed
+2026-11-01 01:58:00+00:00,search,INFO,200,64,Request completed
+2026-11-01 01:58:30+00:00,auth,INFO,200,65,Request completed
+2026-11-01 01:59:00+00:00,payments,INFO,200,66,Request completed
+2026-11-01 01:59:30+00:00,search,INFO,200,67,Request completed
+2026-11-01 02:00:00+00:00,auth,INFO,200,68,Request completed
+2026-11-01 02:00:30+00:00,payments,INFO,200,69,Request completed
+2026-11-01 02:01:00+00:00,search,INFO,200,70,Request completed
+2026-11-01 02:01:30+00:00,auth,INFO,200,71,Request completed
+2026-11-01 02:02:00+00:00,payments,INFO,200,72,Request completed
+2026-11-01 02:02:30+00:00,search,INFO,200,73,Request completed
+2026-11-01 02:03:00+00:00,auth,INFO,200,74,Request completed
+2026-11-01 02:03:30+00:00,payments,WARN,429,75,Rate limit approaching
+2026-11-01 02:04:00+00:00,search,INFO,200,76,Request completed
+2026-11-01 02:04:30+00:00,auth,INFO,200,77,Request completed
+2026-11-01 02:05:00+00:00,payments,INFO,200,78,Request completed
+2026-11-01 02:05:30+00:00,search,INFO,200,79,Request completed
+2026-11-01 02:06:00+00:00,auth,INFO,200,80,Request completed
+2026-11-01 02:06:30+00:00,payments,INFO,200,81,Request completed
+2026-11-01 02:07:00+00:00,search,INFO,200,82,Request completed
+2026-11-01 02:07:30+00:00,auth,INFO,200,83,Request completed
+2026-11-01 02:08:00+00:00,payments,INFO,200,84,Request completed
+2026-11-01 02:08:30+00:00,search,INFO,200,85,Request completed
+2026-11-01 02:09:00+00:00,auth,ERROR,503,836,Upstream timeout request 258 from 192.0.2.4
+2026-11-01 02:09:30+00:00,payments,INFO,200,50,Request completed
+2026-11-01 02:10:00+00:00,search,INFO,200,51,Request completed
+2026-11-01 02:10:30+00:00,auth,INFO,200,52,Request completed
+2026-11-01 02:11:00+00:00,payments,INFO,200,53,Request completed
+2026-11-01 02:11:30+00:00,search,INFO,200,54,Request completed
+2026-11-01 02:12:00+00:00,auth,INFO,200,55,Request completed
+2026-11-01 02:12:30+00:00,payments,INFO,200,56,Request completed
+2026-11-01 02:13:00+00:00,search,WARN,429,57,Rate limit approaching
+2026-11-01 02:13:30+00:00,auth,INFO,200,58,Request completed
+2026-11-01 02:14:00+00:00,payments,INFO,200,59,Request completed
+2026-11-01 02:14:30+00:00,search,INFO,200,60,Request completed
+2026-11-01 02:15:00+00:00,auth,INFO,200,61,Request completed
+2026-11-01 02:15:30+00:00,payments,INFO,200,62,Request completed
+2026-11-01 02:16:00+00:00,search,INFO,200,63,Request completed
+2026-11-01 02:16:30+00:00,auth,INFO,200,64,Request completed
+2026-11-01 02:17:00+00:00,payments,INFO,200,65,Request completed
+2026-11-01 02:17:30+00:00,search,INFO,200,66,Request completed
+2026-11-01 02:18:00+00:00,auth,INFO,200,67,Request completed
+2026-11-01 02:18:30+00:00,payments,INFO,200,68,Request completed
+2026-11-01 02:19:00+00:00,search,INFO,200,69,Request completed
+2026-11-01 02:19:30+00:00,auth,INFO,200,70,Request completed
+2026-11-01 02:20:00+00:00,payments,INFO,200,71,Request completed
+2026-11-01 02:20:30+00:00,search,INFO,200,72,Request completed
+2026-11-01 02:21:00+00:00,auth,INFO,200,73,Request completed
+2026-11-01 02:21:30+00:00,payments,INFO,200,74,Request completed
+2026-11-01 02:22:00+00:00,search,INFO,200,75,Request completed
+2026-11-01 02:22:30+00:00,auth,WARN,429,76,Rate limit approaching
+2026-11-01 02:23:00+00:00,payments,INFO,200,77,Request completed
+2026-11-01 02:23:30+00:00,search,INFO,200,78,Request completed
+2026-11-01 02:24:00+00:00,auth,INFO,200,79,Request completed
+2026-11-01 02:24:30+00:00,payments,INFO,200,80,Request completed
+2026-11-01 02:25:00+00:00,search,INFO,200,81,Request completed
+2026-11-01 02:25:30+00:00,auth,INFO,200,82,Request completed
+2026-11-01 02:26:00+00:00,payments,INFO,200,83,Request completed
+2026-11-01 02:26:30+00:00,search,INFO,200,84,Request completed
+2026-11-01 02:27:00+00:00,auth,INFO,200,85,Request completed
+2026-11-01 02:27:30+00:00,payments,INFO,200,86,Request completed
+2026-11-01 02:28:00+00:00,search,INFO,200,50,Request completed
+2026-11-01 02:28:30+00:00,auth,INFO,200,51,Request completed
+2026-11-01 02:29:00+00:00,payments,INFO,200,52,Request completed
+2026-11-01 02:29:30+00:00,search,INFO,200,53,Request completed
+2026-11-01 02:30:00+00:00,auth,INFO,200,54,Request completed
+2026-11-01 02:30:30+00:00,payments,ERROR,503,805,Upstream timeout request 301 from 192.0.2.4
+2026-11-01 02:31:00+00:00,search,INFO,200,56,Request completed
+2026-11-01 02:31:30+00:00,auth,INFO,200,57,Request completed
+2026-11-01 02:32:00+00:00,payments,WARN,429,58,Rate limit approaching
+2026-11-01 02:32:30+00:00,search,INFO,200,59,Request completed
+2026-11-01 02:33:00+00:00,auth,INFO,200,60,Request completed
+2026-11-01 02:33:30+00:00,payments,INFO,200,61,Request completed
+2026-11-01 02:34:00+00:00,search,INFO,200,62,Request completed
+2026-11-01 02:34:30+00:00,auth,INFO,200,63,Request completed
+2026-11-01 02:35:00+00:00,payments,INFO,200,64,Request completed
+2026-11-01 02:35:30+00:00,search,INFO,200,65,Request completed
+2026-11-01 02:36:00+00:00,auth,INFO,200,66,Request completed
+2026-11-01 02:36:30+00:00,payments,INFO,200,67,Request completed
+2026-11-01 02:37:00+00:00,search,INFO,200,68,Request completed
+2026-11-01 02:37:30+00:00,auth,INFO,200,69,Request completed
+2026-11-01 02:38:00+00:00,payments,INFO,200,70,Request completed
+2026-11-01 02:38:30+00:00,search,INFO,200,71,Request completed
+2026-11-01 02:39:00+00:00,auth,INFO,200,72,Request completed
+2026-11-01 02:39:30+00:00,payments,INFO,200,73,Request completed
+2026-11-01 02:40:00+00:00,search,INFO,200,74,Request completed
+2026-11-01 02:40:30+00:00,auth,INFO,200,75,Request completed
+2026-11-01 02:41:00+00:00,payments,INFO,200,76,Request completed
+2026-11-01 02:41:30+00:00,search,WARN,429,77,Rate limit approaching
+2026-11-01 02:42:00+00:00,auth,INFO,200,78,Request completed
+2026-11-01 02:42:30+00:00,payments,INFO,200,79,Request completed
+2026-11-01 02:43:00+00:00,search,INFO,200,80,Request completed
+2026-11-01 02:43:30+00:00,auth,INFO,200,81,Request completed
+2026-11-01 02:44:00+00:00,payments,INFO,200,82,Request completed
+2026-11-01 02:44:30+00:00,search,INFO,200,83,Request completed
+2026-11-01 02:45:00+00:00,auth,INFO,200,84,Request completed
+2026-11-01 02:45:30+00:00,payments,INFO,200,85,Request completed
+2026-11-01 02:46:00+00:00,search,INFO,200,86,Request completed
+2026-11-01 02:46:30+00:00,auth,INFO,200,50,Request completed
+2026-11-01 02:47:00+00:00,payments,INFO,200,51,Request completed
+2026-11-01 02:47:30+00:00,search,INFO,200,52,Request completed
+2026-11-01 02:48:00+00:00,auth,INFO,200,53,Request completed
+2026-11-01 02:48:30+00:00,payments,INFO,200,54,Request completed
+2026-11-01 02:49:00+00:00,search,INFO,200,55,Request completed
+2026-11-01 02:49:30+00:00,auth,INFO,200,56,Request completed
+2026-11-01 02:50:00+00:00,payments,INFO,200,57,Request completed
+2026-11-01 02:50:30+00:00,search,INFO,200,58,Request completed
+2026-11-01 02:51:00+00:00,auth,WARN,429,59,Rate limit approaching
+2026-11-01 02:51:30+00:00,payments,INFO,200,60,Request completed
+2026-11-01 02:52:00+00:00,search,ERROR,503,811,Upstream timeout request 344 from 192.0.2.4
+2026-11-01 02:52:30+00:00,auth,INFO,200,62,Request completed
+2026-11-01 02:53:00+00:00,payments,INFO,200,63,Request completed
+2026-11-01 02:53:30+00:00,search,INFO,200,64,Request completed
+2026-11-01 02:54:00+00:00,auth,INFO,200,65,Request completed
+2026-11-01 02:54:30+00:00,payments,INFO,200,66,Request completed
+2026-11-01 02:55:00+00:00,search,INFO,200,67,Request completed
+2026-11-01 02:55:30+00:00,auth,INFO,200,68,Request completed
+2026-11-01 02:56:00+00:00,payments,INFO,200,69,Request completed
+2026-11-01 02:56:30+00:00,search,INFO,200,70,Request completed
+2026-11-01 02:57:00+00:00,auth,INFO,200,71,Request completed
+2026-11-01 02:57:30+00:00,payments,INFO,200,72,Request completed
+2026-11-01 02:58:00+00:00,search,INFO,200,73,Request completed
+2026-11-01 02:58:30+00:00,auth,INFO,200,74,Request completed
+2026-11-01 02:59:00+00:00,payments,INFO,200,75,Request completed
+2026-11-01 02:59:30+00:00,search,INFO,200,76,Request completed

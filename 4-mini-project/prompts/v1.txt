@@ -1,0 +1,1 @@
+Summarize these grouped error messages for the on-call engineer. Return a JSON object with string fields summary, hypothesis and check.
