@@ -4,6 +4,12 @@ An on-call engineer can upload an application log, identify service-level error 
 
 ## Demo
 
+
+
+
+https://github.com/user-attachments/assets/7481a1eb-350d-439d-b775-8eea27126a31
+
+
 <video src="media/app-demo.mp4" controls width="100%">
   Your browser does not support embedded video.
 </video>
